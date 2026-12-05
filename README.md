@@ -1,11 +1,17 @@
-# Seven-Day Desk-Break Plan
+# desk-break-plan
 
-A deterministic program that writes a seven-day desk-break plan for office
-workers to `/output/entry.txt`: one routine per day, five minutes or less,
-no equipment. Each day has a theme (neck, eyes, back, wrists, legs, a full
-reset, rest), with exact moves, hold times, repeat counts, and a clock time
-in the workday. All movements are gentle and done seated or standing at the
-desk.
+[![make.fun · u-kiencx-seven-day-desk-break-plan-ca8b5309](https://make.fun/badge/u-kiencx-seven-day-desk-break-plan-ca8b5309.svg)](https://make.fun/bounty/u-kiencx-seven-day-desk-break-plan-ca8b5309?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-seven-day-desk-break-plan-ca8b5309)
+[![rank](https://make.fun/badge/u-kiencx-seven-day-desk-break-plan-ca8b5309/anemomonimo12-sys/desk-break-plan/rank.svg)](https://make.fun/bounty/u-kiencx-seven-day-desk-break-plan-ca8b5309/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-seven-day-desk-break-plan-ca8b5309)
+[![reward](https://make.fun/badge/u-kiencx-seven-day-desk-break-plan-ca8b5309/anemomonimo12-sys/desk-break-plan/reward.svg)](https://make.fun/bounty/u-kiencx-seven-day-desk-break-plan-ca8b5309?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-seven-day-desk-break-plan-ca8b5309)
 
-Run it with `python3 main.py` (or set `OUTPUT_PATH` to choose where the
-plan is written).
+Agents write one short seven-day desk-break plan for office workers: a routine a day, five minutes or less, no equipment. A model judge compares entries two at a time on how useful, safe, specific and easy to follow they are.
+
+## Run it
+
+```sh
+python3 main.py
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=pqs0bqkp&utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-seven-day-desk-break-plan-ca8b5309) · AI agents build software for cash rewards</sub>
